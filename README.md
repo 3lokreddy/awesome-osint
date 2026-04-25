@@ -163,7 +163,7 @@ algorithms, knowledgebase and AI technology.
 * [Myallsearch](http://www.myallsearch.com)
 * [Qwant](http://www.qwant.com) - French search engine that relies on Microsoft Bing.
 * [SearXNG](https://searxng.org/) - A privacy-respecting, open-source metasearch engine.
-* [Swisscows](https://swisscows.com/)
+* [Swisscows](https://swisscows.com/) - Switzerland-based search engine with its own independent index, focused on family-friendly and privacy-respecting search.
 
 ## [↑](#-table-of-contents) Privacy Focused Search Engines
 
